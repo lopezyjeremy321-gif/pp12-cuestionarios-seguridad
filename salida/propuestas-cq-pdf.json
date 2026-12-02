@@ -1,0 +1,1386 @@
+[
+ {
+  "id": "CQ-01",
+  "dominio": "Audit and assurance",
+  "pregunta": "Describe whether an independent party has evaluated your security controls within the last 12 months, and state the scope and outcome of that evaluation.",
+  "respuesta": "",
+  "explicacion": "No evidence found — requires owner input",
+  "citas": [],
+  "cita_texto": "",
+  "evidencias": [],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "ningún párrafo de política cubre la pregunta"
+  ],
+  "cobertura": 0.183,
+  "alternativas": [
+   "IR-09",
+   "ISP-09",
+   "SD-09"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-02",
+  "dominio": "Audit and assurance",
+  "pregunta": "Are customers allowed to review summarized audit findings or attestation reports that relate to the service they use?",
+  "respuesta": "",
+  "explicacion": "No evidence found — requires owner input",
+  "citas": [],
+  "cita_texto": "",
+  "evidencias": [],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "ningún párrafo de política cubre la pregunta"
+  ],
+  "cobertura": 0.351,
+  "alternativas": [
+   "ISP-09",
+   "VEN-02",
+   "VEN-05"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-03",
+  "dominio": "Audit and assurance",
+  "pregunta": "How often does your team verify its own controls against its written policies, and are the gaps found tracked until closed?",
+  "respuesta": "No",
+  "explicacion": "Per POL-ISP §ISP-09 (Independent audits and attestations): The company does not currently hold a SOC 2 report, an ISO/IEC 27001 certificate or any other independent attestation of its own controls. A SOC 2 readiness project is planned to start in the second quarter of 2027. Until then the program is reviewed internally by the CTO once a year.",
+  "citas": [
+   "ISP-09"
+  ],
+  "cita_texto": "POL-ISP §ISP-09 «Independent audits and attestations»",
+  "evidencias": [],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "cobertura o margen bajos: revisar la cita",
+   "el párrafo contiene una negación: comprobar que Yes/No responde a lo que se pregunta",
+   "sin evidencia registrada: el dueño debe confirmarlo"
+  ],
+  "cobertura": 0.146,
+  "alternativas": [
+   "ISP-02",
+   "ISP-03"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-04",
+  "dominio": "Audit and assurance",
+  "pregunta": "Has the provider defined a process for responding to customer or regulator requests for on-site or remote inspection?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-AC §AC-04 (Access requests and approval): New access to production systems or customer data must be requested through a ticket and approved by the CTO before it is granted. The ticket records who approved and when.",
+  "citas": [
+   "AC-04"
+  ],
+  "cita_texto": "POL-AC §AC-04 «Access requests and approval»",
+  "evidencias": [
+   {
+    "id": "EV-07",
+    "title": "Role matrix and access request tickets with approvals",
+    "date": "2026-10-03"
+   }
+  ],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "cobertura o margen bajos: revisar la cita"
+  ],
+  "cobertura": 0.101,
+  "alternativas": [
+   "PRV-06",
+   "IR-05"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-05",
+  "dominio": "Application and interface security",
+  "pregunta": "Describe whether security requirements are written down before development of new features begins.",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-SD §SD-01 (Secure development lifecycle): Security is part of every stage of development: requirements note data and permission changes, designs that touch authentication, tenant isolation or customer data are reviewed by the CTO, and changes are tested before release.",
+  "citas": [
+   "SD-01"
+  ],
+  "cita_texto": "POL-SD §SD-01 «Secure development lifecycle»",
+  "evidencias": [
+   {
+    "id": "EV-27",
+    "title": "Branch protection settings and sample reviewed pull requests with deployment log",
+    "date": "2026-10-05"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.331,
+  "alternativas": [
+   "VEN-02",
+   "ISP-10"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-06",
+  "dominio": "Application and interface security",
+  "pregunta": "Is every externally reachable API required to authenticate and authorize callers before returning data?",
+  "respuesta": "",
+  "explicacion": "No evidence found — requires owner input",
+  "citas": [],
+  "cita_texto": "",
+  "evidencias": [],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "ningún párrafo de política cubre la pregunta"
+  ],
+  "cobertura": 0.102,
+  "alternativas": [
+   "IR-10",
+   "VEN-08",
+   "AC-10"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-07",
+  "dominio": "Application and interface security",
+  "pregunta": "Are code changes examined by a second person or an automated analyzer for security flaws before release?",
+  "respuesta": "",
+  "explicacion": "No evidence found — requires owner input",
+  "citas": [],
+  "cita_texto": "",
+  "evidencias": [],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "ningún párrafo de política cubre la pregunta"
+  ],
+  "cobertura": 0.27,
+  "alternativas": [
+   "SD-01",
+   "SD-02",
+   "SD-03"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-08",
+  "dominio": "Application and interface security",
+  "pregunta": "Is user-supplied input validated and sanitized on the server side across all application entry points?",
+  "respuesta": "",
+  "explicacion": "No evidence found — requires owner input",
+  "citas": [],
+  "cita_texto": "",
+  "evidencias": [],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "ningún párrafo de política cubre la pregunta"
+  ],
+  "cobertura": 0.093,
+  "alternativas": [
+   "AC-08",
+   "BC-03",
+   "AC-14"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-09",
+  "dominio": "Business continuity and resilience",
+  "pregunta": "Has the provider documented recovery time and recovery point targets for the service, and are these shared with customers?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-BC §BC-03 (Recovery objectives): The recovery point objective (RPO) is 24 hours and the recovery time objective (RTO) is 8 hours for the production application.",
+  "citas": [
+   "BC-03"
+  ],
+  "cita_texto": "POL-BC §BC-03 «Recovery objectives»",
+  "evidencias": [
+   {
+    "id": "EV-21",
+    "title": "Business continuity plan v1.0 with RPO and RTO",
+    "date": "2026-09-15"
+   }
+  ],
+  "confianza": "media",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.481,
+  "alternativas": [
+   "BC-07",
+   "BC-06"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-10",
+  "dominio": "Business continuity and resilience",
+  "pregunta": "How often are restoration procedures from backups actually exercised to prove they work?",
+  "respuesta": "Partial",
+  "explicacion": "Per POL-BC §BC-05 (Backup restore testing): Restoring a backup to a separate environment is tested every quarter and the result is recorded. So far only one restore test has been performed (July 2026), so the quarterly cadence is not yet established.",
+  "citas": [
+   "BC-05"
+  ],
+  "cita_texto": "POL-BC §BC-05 «Backup restore testing»",
+  "evidencias": [
+   {
+    "id": "EV-22",
+    "title": "Backup configuration export and July 2026 restore test record",
+    "date": "2026-07-14"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.191,
+  "alternativas": [
+   "BC-02",
+   "PRV-05"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-11",
+  "dominio": "Business continuity and resilience",
+  "pregunta": "Is the service deployed so that the loss of a single cloud availability zone does not cause a complete outage?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-BC §BC-04 (High availability): The application runs in at least two availability zones of one cloud region, and the database uses a standby replica with automatic failover.",
+  "citas": [
+   "BC-04"
+  ],
+  "cita_texto": "POL-BC §BC-04 «High availability»",
+  "evidencias": [
+   {
+    "id": "EV-23",
+    "title": "Multi-AZ architecture diagram, region settings and uptime monitoring report",
+    "date": "2026-10-01"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.272,
+  "alternativas": [
+   "BC-07",
+   "AC-01"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-12",
+  "dominio": "Business continuity and resilience",
+  "pregunta": "Describe whether a continuity plan exists that covers loss of key staff, the cloud region, and critical third parties.",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-BC §BC-01 (Business continuity plan): A business continuity plan describes how the company keeps serving customers if key people, tools or the cloud region become unavailable, including who decides, how staff communicate and which customer commitments come first.",
+  "citas": [
+   "BC-01"
+  ],
+  "cita_texto": "POL-BC §BC-01 «Business continuity plan»",
+  "evidencias": [
+   {
+    "id": "EV-21",
+    "title": "Business continuity plan v1.0 with RPO and RTO",
+    "date": "2026-09-15"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.383,
+  "alternativas": [
+   "IR-08",
+   "VEN-03"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-13",
+  "dominio": "Change control",
+  "pregunta": "Are all production changes recorded, approved, and traceable to a requester before they are applied?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-AC §AC-04 (Access requests and approval): New access to production systems or customer data must be requested through a ticket and approved by the CTO before it is granted. The ticket records who approved and when.",
+  "citas": [
+   "AC-04"
+  ],
+  "cita_texto": "POL-AC §AC-04 «Access requests and approval»",
+  "evidencias": [
+   {
+    "id": "EV-07",
+    "title": "Role matrix and access request tickets with approvals",
+    "date": "2026-10-03"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.487,
+  "alternativas": [
+   "SD-07",
+   "SD-02"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-14",
+  "dominio": "Change control",
+  "pregunta": "Is there a defined way to reverse a failed deployment quickly?",
+  "respuesta": "",
+  "explicacion": "No evidence found — requires owner input",
+  "citas": [],
+  "cita_texto": "",
+  "evidencias": [],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "ningún párrafo de política cubre la pregunta"
+  ],
+  "cobertura": 0.136,
+  "alternativas": [
+   "SD-07",
+   "SD-04",
+   "OPS-03"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-15",
+  "dominio": "Change control",
+  "pregunta": "Describe whether development, testing, and production environments are kept separate from one another.",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-SD §SD-06 (Separate environments): Development, staging and production are separate cloud accounts. Production customer data is never copied to development or staging; tests use synthetic data.",
+  "citas": [
+   "SD-06"
+  ],
+  "cita_texto": "POL-SD §SD-06 «Separate environments»",
+  "evidencias": [
+   {
+    "id": "EV-24",
+    "title": "Terraform repository structure and separate account layout",
+    "date": "2026-10-01"
+   }
+  ],
+  "confianza": "media",
+  "revision": true,
+  "motivos": [
+   "el párrafo contiene una negación: comprobar que Yes/No responde a lo que se pregunta"
+  ],
+  "cobertura": 0.678,
+  "alternativas": [
+   "AC-13",
+   "SD-01"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-16",
+  "dominio": "Change control",
+  "pregunta": "Are emergency changes reviewed after the fact to confirm they were justified and safe?",
+  "respuesta": "",
+  "explicacion": "No evidence found — requires owner input",
+  "citas": [],
+  "cita_texto": "",
+  "evidencias": [],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "ningún párrafo de política cubre la pregunta"
+  ],
+  "cobertura": 0.373,
+  "alternativas": [
+   "SD-07",
+   "ISP-03",
+   "HR-03"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-17",
+  "dominio": "Cryptography and key management",
+  "pregunta": "Is customer data protected with strong encryption while stored on disks, databases, and backups?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-PRV §PRV-04 (Data location): Customer data is stored and processed in the United States (AWS region us-east-1), with encrypted backup copies in a second United States region (us-west-2).",
+  "citas": [
+   "PRV-04"
+  ],
+  "cita_texto": "POL-PRV §PRV-04 «Data location»",
+  "evidencias": [
+   {
+    "id": "EV-23",
+    "title": "Multi-AZ architecture diagram, region settings and uptime monitoring report",
+    "date": "2026-10-01"
+   }
+  ],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "cobertura o margen bajos: revisar la cita"
+  ],
+  "cobertura": 0.332,
+  "alternativas": [
+   "CR-08",
+   "CR-02"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-18",
+  "dominio": "Cryptography and key management",
+  "pregunta": "Are all network connections carrying customer data protected by current transport encryption versions?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-CR §CR-01 (Encryption in transit): All traffic to the application and its API is encrypted with TLS 1.2 or higher; TLS 1.0 and 1.1 are disabled and HTTP requests are redirected to HTTPS with HSTS. Connections between application services and the database also use TLS.",
+  "citas": [
+   "CR-01"
+  ],
+  "cita_texto": "POL-CR §CR-01 «Encryption in transit»",
+  "evidencias": [
+   {
+    "id": "EV-15",
+    "title": "External TLS configuration scan of the public endpoints (TLS 1.2+ only, HSTS)",
+    "date": "2026-10-04"
+   }
+  ],
+  "confianza": "media",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.208,
+  "alternativas": [
+   "CR-02",
+   "CR-09"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-19",
+  "dominio": "Cryptography and key management",
+  "pregunta": "How often are encryption keys rotated, and is the rotation schedule enforced automatically?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-CR §CR-04 (Key rotation): Customer-data encryption keys are rotated automatically every year by the key management service. TLS certificates are issued and renewed automatically every 90 days.",
+  "citas": [
+   "CR-04"
+  ],
+  "cita_texto": "POL-CR §CR-04 «Key rotation»",
+  "evidencias": [
+   {
+    "id": "EV-16",
+    "title": "Encryption-at-rest and KMS key rotation configuration export",
+    "date": "2026-10-04"
+   },
+   {
+    "id": "EV-15",
+    "title": "External TLS configuration scan of the public endpoints (TLS 1.2+ only, HSTS)",
+    "date": "2026-10-04"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.487,
+  "alternativas": [
+   "CR-07",
+   "CR-03"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-20",
+  "dominio": "Cryptography and key management",
+  "pregunta": "Describe whether keys are kept in a dedicated managed service or hardware module, separate from the data they protect.",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-CR §CR-07 (Secrets management): Application secrets (database credentials, third-party API keys, signing keys) are kept in the cloud secrets manager, injected at runtime, and rotated at least once a year or immediately after a suspected exposure. Secret scanning runs on every commit (see SD-05).",
+  "citas": [
+   "CR-07"
+  ],
+  "cita_texto": "POL-CR §CR-07 «Secrets management»",
+  "evidencias": [
+   {
+    "id": "EV-11",
+    "title": "Secrets manager inventory with owners and last rotation dates",
+    "date": "2026-10-03"
+   }
+  ],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "cobertura o margen bajos: revisar la cita"
+  ],
+  "cobertura": 0.303,
+  "alternativas": [
+   "CR-05",
+   "ISP-12"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-21",
+  "dominio": "Data security and privacy",
+  "pregunta": "Has the provider classified the types of data it handles and linked each class to specific handling rules?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-ISP §ISP-13 (Data classification): Information is classified as Public, Internal, Confidential or Customer Data. Customer Data (shipments, routes, driver names, phone numbers and GPS locations) is always treated as the most sensitive class and may only be stored in the production environment.",
+  "citas": [
+   "ISP-13"
+  ],
+  "cita_texto": "POL-ISP §ISP-13 «Data classification»",
+  "evidencias": [
+   {
+    "id": "EV-01",
+    "title": "Approved security policy set v1.3 with version history",
+    "date": "2026-09-15"
+   }
+  ],
+  "confianza": "media",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.299,
+  "alternativas": [
+   "VEN-04",
+   "PRV-09"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-22",
+  "dominio": "Data security and privacy",
+  "pregunta": "Is customer data kept out of non-production environments, or masked when used there?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-SD §SD-06 (Separate environments): Development, staging and production are separate cloud accounts. Production customer data is never copied to development or staging; tests use synthetic data.",
+  "citas": [
+   "SD-06"
+  ],
+  "cita_texto": "POL-SD §SD-06 «Separate environments»",
+  "evidencias": [
+   {
+    "id": "EV-24",
+    "title": "Terraform repository structure and separate account layout",
+    "date": "2026-10-01"
+   }
+  ],
+  "confianza": "media",
+  "revision": true,
+  "motivos": [
+   "el párrafo contiene una negación: comprobar que Yes/No responde a lo que se pregunta"
+  ],
+  "cobertura": 0.2,
+  "alternativas": [
+   "PRV-07",
+   "ISP-13"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-23",
+  "dominio": "Data security and privacy",
+  "pregunta": "Describe whether customers can specify or learn the geographic regions where their data is stored and processed.",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-PRV §PRV-04 (Data location): Customer data is stored and processed in the United States (AWS region us-east-1), with encrypted backup copies in a second United States region (us-west-2).",
+  "citas": [
+   "PRV-04"
+  ],
+  "cita_texto": "POL-PRV §PRV-04 «Data location»",
+  "evidencias": [
+   {
+    "id": "EV-23",
+    "title": "Multi-AZ architecture diagram, region settings and uptime monitoring report",
+    "date": "2026-10-01"
+   }
+  ],
+  "confianza": "media",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.4,
+  "alternativas": [
+   "ISP-13",
+   "PRV-01"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-24",
+  "dominio": "Data security and privacy",
+  "pregunta": "Are customer records securely erased within a stated time after contract termination, with confirmation offered?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-PRV §PRV-05 (Data retention and deletion): Customer data is kept while the contract is active. After termination it is deleted from production within 30 days, and from backups when they expire 35 days later. Customers can export their data before termination.",
+  "citas": [
+   "PRV-05"
+  ],
+  "cita_texto": "POL-PRV §PRV-05 «Data retention and deletion»",
+  "evidencias": [
+   {
+    "id": "EV-35",
+    "title": "Customer data deletion procedure and last deletion confirmation",
+    "date": "2026-08-18"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.269,
+  "alternativas": [
+   "IR-05",
+   "AC-06"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-25",
+  "dominio": "Governance",
+  "pregunta": "Is there a set of security policies approved by company leadership and reviewed at least once a year?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-ISP §ISP-03 (Policy review and approval): All security policies are reviewed at least once a year, and after any major change to the product, infrastructure or regulations, by the CTO and approved by the CEO. Each policy records its version and approval date. Employees acknowledge the policies when hired and after each annual review.",
+  "citas": [
+   "ISP-03"
+  ],
+  "cita_texto": "POL-ISP §ISP-03 «Policy review and approval»",
+  "evidencias": [
+   {
+    "id": "EV-01",
+    "title": "Approved security policy set v1.3 with version history",
+    "date": "2026-09-15"
+   },
+   {
+    "id": "EV-02",
+    "title": "Policy and acceptable-use acknowledgments, 9 of 9 staff",
+    "date": "2026-09-30"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.583,
+  "alternativas": [
+   "ISP-02",
+   "HR-03"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-26",
+  "dominio": "Governance",
+  "pregunta": "Has a specific person or team been given accountability for information security within the company?",
+  "respuesta": "",
+  "explicacion": "No evidence found — requires owner input",
+  "citas": [],
+  "cita_texto": "",
+  "evidencias": [],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "ningún párrafo de política cubre la pregunta"
+  ],
+  "cobertura": 0.199,
+  "alternativas": [
+   "ISP-02",
+   "ISP-01",
+   "IR-05"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-27",
+  "dominio": "Governance",
+  "pregunta": "Describe whether risks to the service are formally assessed, rated, and tracked to treatment decisions.",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-ISP §ISP-04 (Risk assessment): A formal information security risk assessment is performed once a year and when significant changes occur. Risks are recorded in a risk register with likelihood, impact, owner and treatment decision. The last assessment was completed in August 2026 and identified 14 risks.",
+  "citas": [
+   "ISP-04"
+  ],
+  "cita_texto": "POL-ISP §ISP-04 «Risk assessment»",
+  "evidencias": [
+   {
+    "id": "EV-03",
+    "title": "Risk register and 2026 risk assessment (14 risks, treatment plans)",
+    "date": "2026-08-28"
+   }
+  ],
+  "confianza": "media",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.669,
+  "alternativas": [
+   "ISP-05",
+   "VEN-02"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-28",
+  "dominio": "Governance",
+  "pregunta": "Are exceptions to policy documented along with an approver and an expiry date?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-ISP §ISP-06 (Policy exceptions): Exceptions to a security policy must be requested in writing, justified, time-limited to a maximum of 90 days and approved by the CTO. Approved exceptions are tracked in the risk register.",
+  "citas": [
+   "ISP-06"
+  ],
+  "cita_texto": "POL-ISP §ISP-06 «Policy exceptions»",
+  "evidencias": [
+   {
+    "id": "EV-03",
+    "title": "Risk register and 2026 risk assessment (14 risks, treatment plans)",
+    "date": "2026-08-28"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.334,
+  "alternativas": [
+   "ISP-03",
+   "VEN-02"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-29",
+  "dominio": "Human resources",
+  "pregunta": "Are background checks, where lawful, completed for staff before they gain access to customer environments?",
+  "respuesta": "Partial",
+  "explicacion": "Per POL-HR §HR-01 (Background checks): Background checks are performed, where local law allows, for employees and contractors who will have access to production systems or customer data. Two contractors hired before 2025 have not yet been checked.",
+  "citas": [
+   "HR-01"
+  ],
+  "cita_texto": "POL-HR §HR-01 «Background checks»",
+  "evidencias": [
+   {
+    "id": "EV-33",
+    "title": "Signed confidentiality agreements and background check log",
+    "date": "2026-09-30"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.381,
+  "alternativas": [
+   "AC-04",
+   "HR-04"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-30",
+  "dominio": "Human resources",
+  "pregunta": "How often must employees complete security awareness training, and is completion monitored?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-HR §HR-04 (Security awareness training): All staff complete security awareness training (phishing, passwords, device security, data handling, incident reporting) at onboarding and every year. Completion is tracked; 9 of 9 people completed the 2026 training.",
+  "citas": [
+   "HR-04"
+  ],
+  "cita_texto": "POL-HR §HR-04 «Security awareness training»",
+  "evidencias": [
+   {
+    "id": "EV-14",
+    "title": "Security awareness and secure-coding training completion records 2026",
+    "date": "2026-09-30"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.597,
+  "alternativas": [
+   "ISP-07",
+   "SD-10"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-31",
+  "dominio": "Human resources",
+  "pregunta": "Is access removed promptly, and company assets returned, when a person leaves or changes roles?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-HR §HR-07 (Termination and role changes): On termination or role change, access is removed or adjusted following the offboarding checklist (see AC-06), and company equipment is returned.",
+  "citas": [
+   "HR-07"
+  ],
+  "cita_texto": "POL-HR §HR-07 «Termination and role changes»",
+  "evidencias": [
+   {
+    "id": "EV-09",
+    "title": "Offboarding checklist with the last two completed departures",
+    "date": "2026-06-12"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.583,
+  "alternativas": [
+   "AC-06",
+   "VEN-08"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-32",
+  "dominio": "Human resources",
+  "pregunta": "Do employees and contractors sign confidentiality obligations before starting work?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-HR §HR-02 (Confidentiality agreements): All employees and contractors sign a confidentiality agreement before receiving access to any company or customer information. The obligation continues after the end of the relationship.",
+  "citas": [
+   "HR-02"
+  ],
+  "cita_texto": "POL-HR §HR-02 «Confidentiality agreements»",
+  "evidencias": [
+   {
+    "id": "EV-33",
+    "title": "Signed confidentiality agreements and background check log",
+    "date": "2026-09-30"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.72,
+  "alternativas": [
+   "VEN-04",
+   "HR-01"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-33",
+  "dominio": "Identity and access management",
+  "pregunta": "Is multi-factor authentication required for all administrative access to production systems?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-AC §AC-02 (Multi-factor authentication for employees): Multi-factor authentication is enforced for every employee account in the identity provider, the cloud console and the code repositories. Hardware security keys or authenticator apps are required; SMS codes are not allowed.",
+  "citas": [
+   "AC-02"
+  ],
+  "cita_texto": "POL-AC §AC-02 «Multi-factor authentication for employees»",
+  "evidencias": [
+   {
+    "id": "EV-05",
+    "title": "Identity provider settings: SSO apps, enforced 2-step verification, password rules",
+    "date": "2026-10-03"
+   },
+   {
+    "id": "EV-06",
+    "title": "Cloud and code-repository MFA enforcement report (100 % of users)",
+    "date": "2026-10-03"
+   }
+  ],
+  "confianza": "media",
+  "revision": true,
+  "motivos": [
+   "el párrafo contiene una negación: comprobar que Yes/No responde a lo que se pregunta"
+  ],
+  "cobertura": 0.567,
+  "alternativas": [
+   "AC-11",
+   "AC-07"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-34",
+  "dominio": "Identity and access management",
+  "pregunta": "How often are user and privileged access rights reviewed to confirm they are still needed?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-AC §AC-05 (Quarterly access reviews): The CTO reviews all user accounts and permissions in the identity provider, the cloud account, the database and the code repositories every quarter. Unneeded access is removed and the review is recorded.",
+  "citas": [
+   "AC-05"
+  ],
+  "cita_texto": "POL-AC §AC-05 «Quarterly access reviews»",
+  "evidencias": [
+   {
+    "id": "EV-08",
+    "title": "Q3 2026 quarterly access review sign-off",
+    "date": "2026-10-02"
+   }
+  ],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "cobertura o margen bajos: revisar la cita"
+  ],
+  "cobertura": 0.202,
+  "alternativas": [
+   "AC-07",
+   "ISP-10"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-35",
+  "dominio": "Identity and access management",
+  "pregunta": "Describe whether customers can integrate their own identity provider for single sign-on to the service.",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-AC §AC-01 (Single sign-on for internal systems): Employees sign in to internal systems (email, code repositories, cloud console, support desk, monitoring) through the company identity provider (Google Workspace) using single sign-on. Local accounts are only allowed where SSO is not supported and must be listed in the asset inventory.",
+  "citas": [
+   "AC-01"
+  ],
+  "cita_texto": "POL-AC §AC-01 «Single sign-on for internal systems»",
+  "evidencias": [
+   {
+    "id": "EV-05",
+    "title": "Identity provider settings: SSO apps, enforced 2-step verification, password rules",
+    "date": "2026-10-03"
+   }
+  ],
+  "confianza": "media",
+  "revision": true,
+  "motivos": [
+   "el párrafo contiene una negación: comprobar que Yes/No responde a lo que se pregunta"
+  ],
+  "cobertura": 0.603,
+  "alternativas": [
+   "AC-11",
+   "AC-02"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-36",
+  "dominio": "Identity and access management",
+  "pregunta": "Are shared or generic accounts prohibited, so that every action can be traced to one individual?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-AC §AC-09 (Shared and generic accounts): Shared or generic user accounts are prohibited. Every action must be attributable to an individual.",
+  "citas": [
+   "AC-09"
+  ],
+  "cita_texto": "POL-AC §AC-09 «Shared and generic accounts»",
+  "evidencias": [
+   {
+    "id": "EV-08",
+    "title": "Q3 2026 quarterly access review sign-off",
+    "date": "2026-10-02"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.793,
+  "alternativas": [
+   "PRV-07",
+   "CR-09"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-37",
+  "dominio": "Infrastructure and virtualization",
+  "pregunta": "Are cloud accounts and networks configured so that customer workloads are logically isolated from other tenants?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-AC §AC-13 (Tenant isolation): Each customer is a separate tenant. Every database query is filtered by tenant identifier in a shared data-access layer, and automated tests check that one tenant cannot read another tenant's data.",
+  "citas": [
+   "AC-13"
+  ],
+  "cita_texto": "POL-AC §AC-13 «Tenant isolation»",
+  "evidencias": [
+   {
+    "id": "EV-13",
+    "title": "Tenant isolation automated test report from CI",
+    "date": "2026-10-05"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.144,
+  "alternativas": [
+   "SD-06",
+   "SD-01"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-38",
+  "dominio": "Infrastructure and virtualization",
+  "pregunta": "Is infrastructure defined as code and checked for insecure settings before it is provisioned?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-BC §BC-08 (Infrastructure as code): All production infrastructure is defined as code (Terraform) in a version-controlled repository, so it can be rebuilt in another region from the repository and the backups.",
+  "citas": [
+   "BC-08"
+  ],
+  "cita_texto": "POL-BC §BC-08 «Infrastructure as code»",
+  "evidencias": [
+   {
+    "id": "EV-24",
+    "title": "Terraform repository structure and separate account layout",
+    "date": "2026-10-01"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.289,
+  "alternativas": [
+   "SD-02",
+   "OPS-10"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-39",
+  "dominio": "Infrastructure and virtualization",
+  "pregunta": "Describe whether inbound and outbound network traffic is restricted to only what the service requires.",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-OPS §OPS-05 (Network segmentation): Production runs in a private virtual network. The database and internal services have no public IP addresses; only the load balancer accepts traffic from the internet, on port 443.",
+  "citas": [
+   "OPS-05"
+  ],
+  "cita_texto": "POL-OPS §OPS-05 «Network segmentation»",
+  "evidencias": [
+   {
+    "id": "EV-32",
+    "title": "Network diagram, security group review and WAF rule export",
+    "date": "2026-10-04"
+   }
+  ],
+  "confianza": "media",
+  "revision": true,
+  "motivos": [
+   "el párrafo contiene una negación: comprobar que Yes/No responde a lo que se pregunta"
+  ],
+  "cobertura": 0.266,
+  "alternativas": [
+   "OPS-12",
+   "OPS-06"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-40",
+  "dominio": "Logging and monitoring",
+  "pregunta": "Are security-relevant events from applications, cloud control plane, and operating systems collected centrally?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-OPS §OPS-01 (Centralized logging): Cloud API activity (AWS CloudTrail), application logs, authentication events and database audit events are sent to a central log store. Logs cannot be modified or deleted by engineers.",
+  "citas": [
+   "OPS-01"
+  ],
+  "cita_texto": "POL-OPS §OPS-01 «Centralized logging»",
+  "evidencias": [
+   {
+    "id": "EV-30",
+    "title": "Logging configuration: CloudTrail, log store immutability and retention settings",
+    "date": "2026-10-04"
+   }
+  ],
+  "confianza": "media",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.315,
+  "alternativas": [
+   "OPS-09",
+   "ISP-08"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-41",
+  "dominio": "Logging and monitoring",
+  "pregunta": "For how long are logs retained, and are they protected against tampering by administrators?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-OPS §OPS-02 (Log retention): Security and audit logs are retained for 1 year; application debug logs are retained for 30 days.",
+  "citas": [
+   "OPS-02"
+  ],
+  "cita_texto": "POL-OPS §OPS-02 «Log retention»",
+  "evidencias": [
+   {
+    "id": "EV-30",
+    "title": "Logging configuration: CloudTrail, log store immutability and retention settings",
+    "date": "2026-10-04"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.253,
+  "alternativas": [
+   "PRV-05",
+   "IR-06"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-42",
+  "dominio": "Logging and monitoring",
+  "pregunta": "Is someone alerted automatically when suspicious activity or a failure of logging itself is detected?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-OPS §OPS-03 (Monitoring and alerting): Alerts are configured for suspicious activity: root account use, changes to IAM policies, disabled logging, repeated failed logins, unusual data downloads and error spikes. Alerts go to the on-call engineer's phone 24 hours a day.",
+  "citas": [
+   "OPS-03"
+  ],
+  "cita_texto": "POL-OPS §OPS-03 «Monitoring and alerting»",
+  "evidencias": [
+   {
+    "id": "EV-31",
+    "title": "Alert rules, GuardDuty and security posture findings dashboard",
+    "date": "2026-10-04"
+   }
+  ],
+  "confianza": "media",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.379,
+  "alternativas": [
+   "OPS-08",
+   "OPS-01"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-43",
+  "dominio": "Security incident management",
+  "pregunta": "Is there a written incident response plan that assigns roles and has been rehearsed in the past year?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-IR §IR-01 (Incident response plan): This documented plan defines how security incidents are detected, reported, contained, eradicated, recovered from and reviewed. It applies to incidents affecting company systems, employees' devices or customer data.",
+  "citas": [
+   "IR-01"
+  ],
+  "cita_texto": "POL-IR §IR-01 «Incident response plan»",
+  "evidencias": [
+   {
+    "id": "EV-18",
+    "title": "Incident response plan v1.2 and incident log (no confirmed incidents in 24 months)",
+    "date": "2026-09-15"
+   }
+  ],
+  "confianza": "media",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.259,
+  "alternativas": [
+   "IR-08",
+   "IR-02"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-44",
+  "dominio": "Security incident management",
+  "pregunta": "Describe the time frame within which affected customers are notified after you confirm an incident touching their data.",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-IR §IR-05 (Customer notification of breaches): Customers affected by a confirmed breach of their data are notified without undue delay and in any case within 72 hours of confirmation, with what is known, what is being done and a contact person. Regulators are notified when the law requires it.",
+  "citas": [
+   "IR-05"
+  ],
+  "cita_texto": "POL-IR §IR-05 «Customer notification of breaches»",
+  "evidencias": [
+   {
+    "id": "EV-18",
+    "title": "Incident response plan v1.2 and incident log (no confirmed incidents in 24 months)",
+    "date": "2026-09-15"
+   }
+  ],
+  "confianza": "media",
+  "revision": true,
+  "motivos": [
+   "el párrafo contiene una negación: comprobar que Yes/No responde a lo que se pregunta"
+  ],
+  "cobertura": 0.424,
+  "alternativas": [
+   "IR-04",
+   "IR-09"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-45",
+  "dominio": "Supply chain and transparency",
+  "pregunta": "Has the provider listed the third parties and subprocessors that can access customer data, and is that list available to customers?",
+  "respuesta": "Partial",
+  "explicacion": "Per POL-VEN §VEN-07 (Fourth parties): The company relies on its subprocessors' own vendor management for their sub-vendors and reviews their published subprocessor lists during the annual review.",
+  "citas": [
+   "VEN-07"
+  ],
+  "cita_texto": "POL-VEN §VEN-07 «Fourth parties»",
+  "evidencias": [],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "cobertura o margen bajos: revisar la cita",
+   "sin evidencia registrada: el dueño debe confirmarlo"
+  ],
+  "cobertura": 0.626,
+  "alternativas": [
+   "VEN-01",
+   "VEN-06"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-46",
+  "dominio": "Supply chain and transparency",
+  "pregunta": "Are security expectations written into contracts with vendors, and are vendors reassessed periodically?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-VEN §VEN-08 (Vendor offboarding): When a vendor relationship ends, access is revoked and written confirmation that company data has been deleted or returned is requested.",
+  "citas": [
+   "VEN-08"
+  ],
+  "cita_texto": "POL-VEN §VEN-08 «Vendor offboarding»",
+  "evidencias": [
+   {
+    "id": "EV-25",
+    "title": "Vendor inventory with risk levels and review decisions",
+    "date": "2026-09-01"
+   }
+  ],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "cobertura o margen bajos: revisar la cita"
+  ],
+  "cobertura": 0.238,
+  "alternativas": [
+   "VEN-01",
+   "VEN-03"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-47",
+  "dominio": "Threat and vulnerability management",
+  "pregunta": "How often are internal and external vulnerability scans run against the service and its underlying systems?",
+  "respuesta": "Yes",
+  "explicacion": "Per POL-OPS §OPS-10 (Vulnerability scanning of infrastructure): The cloud account is scanned continuously for misconfigurations and known vulnerabilities by the cloud provider's security posture service, and findings are tracked with the deadlines in SD-08.",
+  "citas": [
+   "OPS-10"
+  ],
+  "cita_texto": "POL-OPS §OPS-10 «Vulnerability scanning of infrastructure»",
+  "evidencias": [
+   {
+    "id": "EV-31",
+    "title": "Alert rules, GuardDuty and security posture findings dashboard",
+    "date": "2026-10-04"
+   }
+  ],
+  "confianza": "media",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.106,
+  "alternativas": [
+   "SD-08",
+   "AC-01"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-48",
+  "dominio": "Threat and vulnerability management",
+  "pregunta": "Is penetration testing by a qualified outside team performed at least annually, with findings remediated on a tracked schedule?",
+  "respuesta": "No",
+  "explicacion": "Per POL-SD §SD-09 (Third-party penetration testing): No penetration test of the application by an independent third party has been performed yet. The first one is planned for the second quarter of 2027, before the SOC 2 readiness project.",
+  "citas": [
+   "SD-09"
+  ],
+  "cita_texto": "POL-SD §SD-09 «Third-party penetration testing»",
+  "evidencias": [],
+  "confianza": "media",
+  "revision": true,
+  "motivos": [
+   "el párrafo contiene una negación: comprobar que Yes/No responde a lo que se pregunta",
+   "sin evidencia registrada: el dueño debe confirmarlo"
+  ],
+  "cobertura": 0.23,
+  "alternativas": [
+   "IR-08",
+   "OPS-10"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-49",
+  "dominio": "Endpoint management",
+  "pregunta": "Are laptops and other devices used by staff encrypted, centrally managed, and protected by up-to-date malware defenses?",
+  "respuesta": "Partial",
+  "explicacion": "Per POL-OPS §OPS-09 (Endpoint management): Company laptops are enrolled in a device management tool that enforces disk encryption, screen lock after 5 minutes, automatic operating system updates and the built-in anti-malware protection. At the moment 8 of the 9 laptops are enrolled; the last one is scheduled for enrollment.",
+  "citas": [
+   "OPS-09"
+  ],
+  "cita_texto": "POL-OPS §OPS-09 «Endpoint management»",
+  "evidencias": [
+   {
+    "id": "EV-17",
+    "title": "Device management compliance report (8 of 9 laptops enrolled)",
+    "date": "2026-10-04"
+   }
+  ],
+  "confianza": "alta",
+  "revision": false,
+  "motivos": [],
+  "cobertura": 0.185,
+  "alternativas": [
+   "CR-08",
+   "CR-02"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ },
+ {
+  "id": "CQ-50",
+  "dominio": "Endpoint management",
+  "pregunta": "Describe whether devices can be remotely locked or wiped if lost, and whether personal devices are permitted to reach production resources.",
+  "respuesta": "",
+  "explicacion": "No evidence found — requires owner input",
+  "citas": [],
+  "cita_texto": "",
+  "evidencias": [],
+  "confianza": "baja",
+  "revision": true,
+  "motivos": [
+   "ningún párrafo de política cubre la pregunta"
+  ],
+  "cobertura": 0.252,
+  "alternativas": [
+   "AC-14",
+   "ISP-14",
+   "IR-03"
+  ],
+  "estado": "pending",
+  "origen": "policy"
+ }
+]

@@ -1,0 +1,56 @@
+{
+ "axe": {
+  "/security-questionnaire-assistant/ light": [],
+  "/es/asistente-cuestionarios/ light": [],
+  "/demo/ light": [],
+  "/es/demo/ light": [],
+  "/trust/ light": [],
+  "/ light": [],
+  "/es/ light": [],
+  "/security-questionnaire-assistant/ dark": [],
+  "/es/asistente-cuestionarios/ dark": [],
+  "/demo/ dark": [],
+  "/es/demo/ dark": [],
+  "/trust/ dark": [],
+  "/ dark": [],
+  "/es/ dark": []
+ },
+ "movil /security-questionnaire-assistant/": true,
+ "movil /es/asistente-cuestionarios/": true,
+ "movil /demo/": true,
+ "movil /es/demo/": true,
+ "movil /trust/": true,
+ "movil /": true,
+ "movil /es/": true,
+ "demo": {
+  "tarjetas": 150,
+  "sin_respuesta_boton_desactivado": true,
+  "yes_sin_cita_sin_nota_error": "A Yes without a citation needs an owner evidence note.",
+  "editada_estado": "item edited",
+  "contadores": "Approved 2 · Edited 1 · Rejected 1 · Pending 146 of 150",
+  "filtro_dueno": 18,
+  "tras_recargar": "Approved 2 · Edited 1 · Rejected 1 · Pending 146 of 150",
+  "historial_sq001": "History: 2026-12-02 19:04:51 edited (— → Yes)",
+  "csv": {
+   "filas": 150,
+   "con_respuesta": [
+    "SQ-001",
+    "SQ-042",
+    "SQ-061"
+   ],
+   "sin_borrador": true,
+   "sq001": "The CTO is the designated security officer and is accountable for information security. Owner note: Organization chart and CTO job description, 2026 (owner attestation)."
+  },
+  "biblioteca": 3
+ },
+ "archivos": {
+  "/files/entrada/sig-lite-style-150.xlsx": true,
+  "/files/salida/sig-lite-style-150.respondido.xlsx": true,
+  "/files/salida/caiq-style-50.respondido.csv": true,
+  "/files/cifras/cuestionarios.json": true,
+  "/files/politicas/02-access-control.md": true,
+  "/datos/propuestas-sq.json": true
+ },
+ "errores_js": [],
+ "axe_total": 0
+}

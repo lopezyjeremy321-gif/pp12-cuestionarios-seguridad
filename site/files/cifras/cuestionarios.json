@@ -1,0 +1,488 @@
+{
+ "fecha": "2026-12-02",
+ "politicas": 10,
+ "parrafos": 106,
+ "evidencias": 35,
+ "modelo": {
+  "denso": "BAAI/bge-small-en-v1.5 (fastembed, CPU)",
+  "lexico": "BM25 + sinónimos",
+  "llm": "ninguno: respuesta extractiva"
+ },
+ "segundos_indice": 4.7,
+ "cuestionarios": {
+  "sq": {
+   "preguntas": 150,
+   "cobertura_pct": 87.3,
+   "propuestas_con_cita": 131,
+   "propuestas_con_cita_correcta_pct": 87.0,
+   "con_evidencia_registrada_pct": 79.3,
+   "a_revision_humana_pct": 49.3,
+   "a_revision_humana": 74,
+   "sin_evidencia_requiere_dueno": 19,
+   "sin_respuesta_en_politicas_detectadas": "5/10",
+   "con_respuesta_mandadas_al_dueno": [
+    "SQ-001",
+    "SQ-023",
+    "SQ-034",
+    "SQ-049",
+    "SQ-116",
+    "SQ-117",
+    "SQ-132",
+    "SQ-133",
+    "SQ-134",
+    "SQ-135",
+    "SQ-136",
+    "SQ-143",
+    "SQ-144",
+    "SQ-149"
+   ],
+   "propuestas_para_preguntas_sin_respuesta": [
+    "SQ-002",
+    "SQ-008",
+    "SQ-056",
+    "SQ-146",
+    "SQ-148"
+   ],
+   "respuesta_correcta_pct": 85.2,
+   "respuestas_evaluables": 142,
+   "yes": 112,
+   "yes_sin_evidencia": [],
+   "yes_incorrectos": [
+    "SQ-002",
+    "SQ-008",
+    "SQ-028",
+    "SQ-036",
+    "SQ-056",
+    "SQ-099",
+    "SQ-126",
+    "SQ-129",
+    "SQ-146"
+   ],
+   "yes_incorrectos_marcados_para_revision": [
+    "SQ-056",
+    "SQ-099",
+    "SQ-129",
+    "SQ-146"
+   ],
+   "confianza": {
+    "alta": 54,
+    "media": 60,
+    "baja": 36
+   },
+   "errores_de_cita": [
+    {
+     "id": "SQ-002",
+     "propuesta": "ISP-03",
+     "esperada": [
+      "NONE"
+     ]
+    },
+    {
+     "id": "SQ-008",
+     "propuesta": "HR-04",
+     "esperada": [
+      "NONE"
+     ]
+    },
+    {
+     "id": "SQ-009",
+     "propuesta": "VEN-02",
+     "esperada": [
+      "ISP-04",
+      "SD-01"
+     ]
+    },
+    {
+     "id": "SQ-013",
+     "propuesta": "HR-06",
+     "esperada": [
+      "ISP-01"
+     ]
+    },
+    {
+     "id": "SQ-016",
+     "propuesta": "ISP-03",
+     "esperada": [
+      "HR-06"
+     ]
+    },
+    {
+     "id": "SQ-026",
+     "propuesta": "ISP-07",
+     "esperada": [
+      "HR-04"
+     ]
+    },
+    {
+     "id": "SQ-028",
+     "propuesta": "HR-04",
+     "esperada": [
+      "SD-10"
+     ]
+    },
+    {
+     "id": "SQ-044",
+     "propuesta": "AC-02",
+     "esperada": [
+      "AC-11"
+     ]
+    },
+    {
+     "id": "SQ-045",
+     "propuesta": "AC-01",
+     "esperada": [
+      "AC-11"
+     ]
+    },
+    {
+     "id": "SQ-056",
+     "propuesta": "SD-06",
+     "esperada": [
+      "NONE"
+     ]
+    },
+    {
+     "id": "SQ-071",
+     "propuesta": "OPS-02",
+     "esperada": [
+      "OPS-01"
+     ]
+    },
+    {
+     "id": "SQ-102",
+     "propuesta": "BC-06",
+     "esperada": [
+      "BC-01",
+      "BC-08",
+      "BC-03"
+     ]
+    },
+    {
+     "id": "SQ-106",
+     "propuesta": "PRV-04",
+     "esperada": [
+      "BC-02"
+     ]
+    },
+    {
+     "id": "SQ-114",
+     "propuesta": "ISP-10",
+     "esperada": [
+      "VEN-04"
+     ]
+    },
+    {
+     "id": "SQ-115",
+     "propuesta": "VEN-01",
+     "esperada": [
+      "VEN-04"
+     ]
+    },
+    {
+     "id": "SQ-146",
+     "propuesta": "VEN-02",
+     "esperada": [
+      "NONE"
+     ]
+    },
+    {
+     "id": "SQ-148",
+     "propuesta": "ISP-10",
+     "esperada": [
+      "NONE"
+     ]
+    }
+   ],
+   "papel": "desarrollo",
+   "archivo": "sig-lite-style-150.xlsx",
+   "formato": "xlsx",
+   "exportado": "sig-lite-style-150.respondido.xlsx",
+   "segundos_proceso": 2.88,
+   "tiempo": {
+    "manual_estimado_h": 12.5,
+    "asistido_estimado_h": 8.1,
+    "ahorro_pct": 35.2,
+    "supuestos_min": {
+     "manual_por_pregunta": 5,
+     "revisar_propuesta": 1,
+     "revisar_marcada": 4,
+     "dueno": 10
+    },
+    "nota": "[inferencia] minutos humanos estimados, no medidos"
+   }
+  },
+  "cq": {
+   "preguntas": 50,
+   "cobertura_pct": 82.0,
+   "propuestas_con_cita": 41,
+   "propuestas_con_cita_correcta_pct": 85.4,
+   "con_evidencia_registrada_pct": 76.0,
+   "a_revision_humana_pct": 46.0,
+   "a_revision_humana": 23,
+   "sin_evidencia_requiere_dueno": 9,
+   "sin_respuesta_en_politicas_detectadas": "2/3",
+   "con_respuesta_mandadas_al_dueno": [
+    "CQ-01",
+    "CQ-02",
+    "CQ-07",
+    "CQ-14",
+    "CQ-16",
+    "CQ-26",
+    "CQ-50"
+   ],
+   "propuestas_para_preguntas_sin_respuesta": [
+    "CQ-04"
+   ],
+   "respuesta_correcta_pct": 81.6,
+   "respuestas_evaluables": 49,
+   "yes": 35,
+   "yes_sin_evidencia": [],
+   "yes_incorrectos": [
+    "CQ-04"
+   ],
+   "yes_incorrectos_marcados_para_revision": [
+    "CQ-04"
+   ],
+   "confianza": {
+    "alta": 18,
+    "media": 16,
+    "baja": 16
+   },
+   "errores_de_cita": [
+    {
+     "id": "CQ-04",
+     "propuesta": "AC-04",
+     "esperada": [
+      "NONE"
+     ]
+    },
+    {
+     "id": "CQ-17",
+     "propuesta": "PRV-04",
+     "esperada": [
+      "CR-02"
+     ]
+    },
+    {
+     "id": "CQ-20",
+     "propuesta": "CR-07",
+     "esperada": [
+      "CR-03"
+     ]
+    },
+    {
+     "id": "CQ-35",
+     "propuesta": "AC-01",
+     "esperada": [
+      "AC-11"
+     ]
+    },
+    {
+     "id": "CQ-45",
+     "propuesta": "VEN-07",
+     "esperada": [
+      "VEN-06"
+     ]
+    },
+    {
+     "id": "CQ-46",
+     "propuesta": "VEN-08",
+     "esperada": [
+      "VEN-04",
+      "VEN-03"
+     ]
+    }
+   ],
+   "papel": "control",
+   "archivo": "caiq-style-50.csv",
+   "formato": "csv",
+   "exportado": "caiq-style-50.respondido.csv",
+   "segundos_proceso": 0.72,
+   "tiempo": {
+    "manual_estimado_h": 4.2,
+    "asistido_estimado_h": 2.9,
+    "ahorro_pct": 30.8,
+    "supuestos_min": {
+     "manual_por_pregunta": 5,
+     "revisar_propuesta": 1,
+     "revisar_marcada": 4,
+     "dueno": 10
+    },
+    "nota": "[inferencia] minutos humanos estimados, no medidos"
+   }
+  },
+  "cq-pdf": {
+   "preguntas": 50,
+   "cobertura_pct": 82.0,
+   "propuestas_con_cita": 41,
+   "propuestas_con_cita_correcta_pct": 85.4,
+   "con_evidencia_registrada_pct": 76.0,
+   "a_revision_humana_pct": 46.0,
+   "a_revision_humana": 23,
+   "sin_evidencia_requiere_dueno": 9,
+   "sin_respuesta_en_politicas_detectadas": "2/3",
+   "con_respuesta_mandadas_al_dueno": [
+    "CQ-01",
+    "CQ-02",
+    "CQ-07",
+    "CQ-14",
+    "CQ-16",
+    "CQ-26",
+    "CQ-50"
+   ],
+   "propuestas_para_preguntas_sin_respuesta": [
+    "CQ-04"
+   ],
+   "respuesta_correcta_pct": 81.6,
+   "respuestas_evaluables": 49,
+   "yes": 35,
+   "yes_sin_evidencia": [],
+   "yes_incorrectos": [
+    "CQ-04"
+   ],
+   "yes_incorrectos_marcados_para_revision": [
+    "CQ-04"
+   ],
+   "confianza": {
+    "alta": 18,
+    "media": 16,
+    "baja": 16
+   },
+   "errores_de_cita": [
+    {
+     "id": "CQ-04",
+     "propuesta": "AC-04",
+     "esperada": [
+      "NONE"
+     ]
+    },
+    {
+     "id": "CQ-17",
+     "propuesta": "PRV-04",
+     "esperada": [
+      "CR-02"
+     ]
+    },
+    {
+     "id": "CQ-20",
+     "propuesta": "CR-07",
+     "esperada": [
+      "CR-03"
+     ]
+    },
+    {
+     "id": "CQ-35",
+     "propuesta": "AC-01",
+     "esperada": [
+      "AC-11"
+     ]
+    },
+    {
+     "id": "CQ-45",
+     "propuesta": "VEN-07",
+     "esperada": [
+      "VEN-06"
+     ]
+    },
+    {
+     "id": "CQ-46",
+     "propuesta": "VEN-08",
+     "esperada": [
+      "VEN-04",
+      "VEN-03"
+     ]
+    }
+   ],
+   "papel": "control (PDF)",
+   "archivo": "caiq-style-50.pdf",
+   "formato": "pdf",
+   "exportado": "caiq-style-50-from-pdf.respondido.csv",
+   "segundos_proceso": 1.25,
+   "tiempo": {
+    "manual_estimado_h": 4.2,
+    "asistido_estimado_h": 2.9,
+    "ahorro_pct": 30.8,
+    "supuestos_min": {
+     "manual_por_pregunta": 5,
+     "revisar_propuesta": 1,
+     "revisar_marcada": 4,
+     "dueno": 10
+    },
+    "nota": "[inferencia] minutos humanos estimados, no medidos"
+   }
+  }
+ },
+ "pdf_igual_que_csv": true,
+ "total_200": {
+  "preguntas": 200,
+  "cobertura_pct": 86.0,
+  "propuestas_con_cita": 172,
+  "propuestas_con_cita_correcta_pct": 86.6,
+  "con_evidencia_registrada_pct": 78.5,
+  "a_revision_humana_pct": 48.5,
+  "a_revision_humana": 97,
+  "sin_evidencia_requiere_dueno": 28,
+  "sin_respuesta_en_politicas_detectadas": "7/13",
+  "con_respuesta_mandadas_al_dueno": [
+   "SQ-001",
+   "SQ-023",
+   "SQ-034",
+   "SQ-049",
+   "SQ-116",
+   "SQ-117",
+   "SQ-132",
+   "SQ-133",
+   "SQ-134",
+   "SQ-135",
+   "SQ-136",
+   "SQ-143",
+   "SQ-144",
+   "SQ-149",
+   "CQ-01",
+   "CQ-02",
+   "CQ-07",
+   "CQ-14",
+   "CQ-16",
+   "CQ-26",
+   "CQ-50"
+  ],
+  "propuestas_para_preguntas_sin_respuesta": [
+   "SQ-002",
+   "SQ-008",
+   "SQ-056",
+   "SQ-146",
+   "SQ-148",
+   "CQ-04"
+  ],
+  "respuesta_correcta_pct": 84.3,
+  "respuestas_evaluables": 191,
+  "yes": 147,
+  "yes_sin_evidencia": [],
+  "yes_incorrectos": [
+   "SQ-002",
+   "SQ-008",
+   "SQ-028",
+   "SQ-036",
+   "SQ-056",
+   "SQ-099",
+   "SQ-126",
+   "SQ-129",
+   "SQ-146",
+   "CQ-04"
+  ],
+  "yes_incorrectos_marcados_para_revision": [
+   "SQ-056",
+   "SQ-099",
+   "SQ-129",
+   "SQ-146",
+   "CQ-04"
+  ],
+  "confianza": {
+   "alta": 72,
+   "media": 76,
+   "baja": 52
+  }
+ },
+ "yes_sin_evidencia_total": [],
+ "segundos_total": 9.7
+}

@@ -1,0 +1,143 @@
+{
+ "fecha": "2026-12-02",
+ "cuestionarios": {
+  "total_200": {
+   "preguntas": 200,
+   "cobertura_pct": 86.0,
+   "propuestas_con_cita": 172,
+   "propuestas_con_cita_correcta_pct": 86.6,
+   "con_evidencia_registrada_pct": 78.5,
+   "a_revision_humana_pct": 48.5,
+   "a_revision_humana": 97,
+   "sin_evidencia_requiere_dueno": 28,
+   "sin_respuesta_en_politicas_detectadas": "7/13",
+   "respuesta_correcta_pct": 84.3,
+   "respuestas_evaluables": 191,
+   "yes": 147,
+   "confianza": {
+    "alta": 72,
+    "media": 76,
+    "baja": 52
+   }
+  },
+  "sig_lite_estilo_150_ajuste": {
+   "cobertura_pct": 87.3,
+   "propuestas_con_cita_correcta_pct": 87.0,
+   "con_evidencia_registrada_pct": 79.3,
+   "a_revision_humana_pct": 49.3,
+   "respuesta_correcta_pct": 85.2,
+   "tiempo": {
+    "manual_estimado_h": 12.5,
+    "asistido_estimado_h": 8.1,
+    "ahorro_pct": 35.2,
+    "supuestos_min": {
+     "manual_por_pregunta": 5,
+     "revisar_propuesta": 1,
+     "revisar_marcada": 4,
+     "dueno": 10
+    },
+    "nota": "[inferencia] minutos humanos estimados, no medidos"
+   },
+   "segundos_proceso": 2.88
+  },
+  "caiq_estilo_50_control": {
+   "cobertura_pct": 82.0,
+   "propuestas_con_cita_correcta_pct": 85.4,
+   "con_evidencia_registrada_pct": 76.0,
+   "a_revision_humana_pct": 46.0,
+   "respuesta_correcta_pct": 81.6,
+   "tiempo": {
+    "manual_estimado_h": 4.2,
+    "asistido_estimado_h": 2.9,
+    "ahorro_pct": 30.8,
+    "supuestos_min": {
+     "manual_por_pregunta": 5,
+     "revisar_propuesta": 1,
+     "revisar_marcada": 4,
+     "dueno": 10
+    },
+    "nota": "[inferencia] minutos humanos estimados, no medidos"
+   },
+   "segundos_proceso": 0.72
+  },
+  "yes_incorrectos": [
+   "SQ-002",
+   "SQ-008",
+   "SQ-028",
+   "SQ-036",
+   "SQ-056",
+   "SQ-099",
+   "SQ-126",
+   "SQ-129",
+   "SQ-146",
+   "CQ-04"
+  ],
+  "yes_incorrectos_marcados": [
+   "SQ-056",
+   "SQ-099",
+   "SQ-129",
+   "SQ-146",
+   "CQ-04"
+  ]
+ },
+ "demo": {
+  "tarjetas": 150,
+  "sin_respuesta_boton_desactivado": true,
+  "yes_sin_cita_sin_nota_error": "A Yes without a citation needs an owner evidence note.",
+  "editada_estado": "item edited",
+  "contadores": "Approved 2 · Edited 1 · Rejected 1 · Pending 146 of 150",
+  "filtro_dueno": 18,
+  "tras_recargar": "Approved 2 · Edited 1 · Rejected 1 · Pending 146 of 150",
+  "historial_sq001": "History: 2026-12-02 19:04:51 edited (— → Yes)",
+  "csv": {
+   "filas": 150,
+   "con_respuesta": [
+    "SQ-001",
+    "SQ-042",
+    "SQ-061"
+   ],
+   "sin_borrador": true,
+   "sq001": "The CTO is the designated security officer and is accountable for information security. Owner note: Organization chart and CTO job description, 2026 (owner attestation)."
+  },
+  "biblioteca": 3
+ },
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 14,
+ "errores_js": 0,
+ "movil_sin_scroll_horizontal": true,
+ "archivos": {
+  "/files/entrada/sig-lite-style-150.xlsx": true,
+  "/files/salida/sig-lite-style-150.respondido.xlsx": true,
+  "/files/salida/caiq-style-50.respondido.csv": true,
+  "/files/cifras/cuestionarios.json": true,
+  "/files/politicas/02-access-control.md": true,
+  "/datos/propuestas-sq.json": true
+ },
+ "pruebas": {
+  "ejecutadas": 19,
+  "ok": true,
+  "saltadas": 0
+ },
+ "criterios": {
+  "cuestionario_de_150_o_mas_preguntas": true,
+  "propuestas_con_cita_correcta_80_total": true,
+  "propuestas_con_cita_correcta_80_control": true,
+  "cero_yes_sin_evidencia": true,
+  "sin_evidencia_va_al_dueno": true,
+  "tiempo_medido_y_estimado": true,
+  "importa_xlsx_csv_pdf": true,
+  "demo_aprobar_editar_rechazar": true,
+  "demo_yes_sin_cita_exige_nota": true,
+  "demo_historial_persiste": true,
+  "demo_export_solo_aprobadas": true,
+  "biblioteca_de_aprobadas": true,
+  "archivos_servidos": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "sin_errores_js": true,
+  "pruebas_ok": true
+ },
+ "notas": {
+  "yes_incorrectos": "Hay respuestas Yes con cita y evidencia reales que aun así son incorrectas (p. ej. preguntas en negativo); por eso cada respuesta necesita aprobación humana. Ver el caso de estudio."
+ }
+}

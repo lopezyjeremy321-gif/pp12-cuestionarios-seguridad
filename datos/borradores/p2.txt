@@ -1,0 +1,8 @@
+Write an ORIGINAL cloud-service security self-assessment questionnaire that an enterprise sends to a small SaaS provider hosted on a public cloud. It should resemble the style of cloud-controls self-assessments, but you must NOT reproduce, paraphrase closely, or number questions like any copyrighted questionnaire (CAIQ, CCM, SIG, VSA). Write every question in your own words, in a different style from typical "Do you have X?" questionnaires: use phrasings such as "Describe whether...", "Are ... ", "Is ... ", "How often ...", "Has the provider ...".
+
+Exactly 50 questions across these domains (use these exact names): Audit and assurance; Application and interface security; Business continuity and resilience; Change control; Cryptography and key management; Data security and privacy; Governance; Human resources; Identity and access management; Infrastructure and virtualization; Logging and monitoring; Security incident management; Supply chain and transparency; Threat and vulnerability management; Endpoint management.
+
+Each question must be answerable with Yes / No / Partial plus a short explanation.
+
+Output ONLY CSV with header: id,domain,question
+ids are CQ-01 to CQ-50. Quote every field with double quotes. No commentary before or after.

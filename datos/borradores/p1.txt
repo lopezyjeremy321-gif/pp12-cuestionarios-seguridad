@@ -1,0 +1,9 @@
+Write an ORIGINAL vendor security questionnaire that a large enterprise customer would send to a small B2B SaaS vendor before signing a contract. It should resemble the scope of a "lite" standardized vendor questionnaire, but you must NOT reproduce, paraphrase closely, or number questions like any copyrighted questionnaire (SIG, SIG Lite, CAIQ, VSA, HECVAT). Write every question in your own words.
+
+Exactly 150 questions, 10 per domain, in these 15 domains (use these exact domain names):
+Governance and risk management; Information security policy; Human resources security; Asset management; Access control; Application security and SDLC; Cryptography; Operations, logging and monitoring; Network security; Incident management; Business continuity and disaster recovery; Third-party and vendor management; Privacy and data protection; Physical and environmental security; Compliance and audit.
+
+Mix easy yes/no questions with more specific ones (frequencies, scopes, named practices). Each question must be answerable with Yes / No / Partial plus a short explanation. Do not ask for document uploads.
+
+Output ONLY CSV with header: id,domain,question
+ids are SQ-001 to SQ-150. Quote every field with double quotes. No commentary before or after.

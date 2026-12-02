@@ -1,0 +1,78 @@
+/* PP12 · Asistente de cuestionarios de seguridad. Identidad «libro de controles»: papel, tinta azul marino, sello ocre.
+   Tokens en 3 capas: primitivos → semántica → componentes. Sin estilos en línea (CSP). */
+@font-face{font-family:"Rethink Sans";font-weight:700;font-display:swap;src:url(/fonts/RethinkSans-700.woff2) format("woff2")}
+@font-face{font-family:"Commissioner";font-weight:400;font-display:swap;src:url(/fonts/Commissioner-400.woff2) format("woff2")}
+@font-face{font-family:"Commissioner";font-weight:700;font-display:swap;src:url(/fonts/Commissioner-700.woff2) format("woff2")}
+@font-face{font-family:"Reddit Mono";font-weight:400;font-display:swap;src:url(/fonts/RedditMono-400.woff2) format("woff2")}
+/* Capa 1 · primitivos */
+:root{--paper-50:#f7f4ec;--paper-0:#ffffff;--paper-100:#efeadd;--paper-300:#d6cfbd;--ink-900:#17202e;--ink-600:#4a5262;
+--navy-900:#14213d;--navy-950:#0a1020;--navy-800:#1d2e52;--navy-600:#3a4d78;--ochre-400:#f2b84b;--verdigris-700:#0f6a5b;--verdigris-300:#6fd6bf;
+--teal-400:#4cc3a5;--steel-300:#8fa1c7;--coral-400:#ff8a7a;--rust-700:#a3321f;--rust-300:#ff9e8c;
+--night-950:#0e131c;--night-900:#161d29;--night-800:#1e2735;--night-600:#334055;
+--mint-100:#d9f2ea;--mint-900:#0b4f43;--sand-100:#fbecc8;--sand-900:#6b4a00;--fog-100:#e3e7f0;--fog-900:#2c3a57;--blush-100:#fde2dd;--blush-900:#8a2a1a;
+/* Capa 2 · semántica */
+--bg:var(--paper-50);--surface:var(--paper-0);--surface-2:var(--paper-100);--line:var(--paper-300);--text:var(--ink-900);--muted:var(--ink-600);
+--link:var(--verdigris-700);--focus:var(--verdigris-700);--danger:var(--rust-700);--ok:var(--verdigris-700);--ok-text:#ffffff;
+--hero-bg:var(--navy-900);--hero-text:#f2efe6;--hero-muted:#c4c9d6;--hero-accent:var(--ochre-400);
+--cell-yes:var(--teal-400);--cell-partial:var(--ochre-400);--cell-no:var(--steel-300);--cell-owner:var(--coral-400);
+--b-yes-bg:var(--mint-100);--b-yes:var(--mint-900);--b-partial-bg:var(--sand-100);--b-partial:var(--sand-900);--b-no-bg:var(--fog-100);--b-no:var(--fog-900);--b-owner-bg:var(--blush-100);--b-owner:var(--blush-900);
+/* Capa 3 · componentes */
+--radius:10px;--wrap:1120px;--btn-bg:var(--ochre-400);--btn-text:var(--navy-900)}
+@media (prefers-color-scheme:dark){:root{--bg:var(--night-950);--surface:var(--night-900);--surface-2:var(--night-800);--line:var(--night-600);--text:#ece8de;--muted:#b9c0cc;
+--link:var(--verdigris-300);--focus:var(--ochre-400);--danger:var(--rust-300);--ok:var(--verdigris-300);--ok-text:var(--night-950);--hero-bg:var(--navy-950);
+--b-yes-bg:#12392f;--b-yes:#9ff0d8;--b-partial-bg:#3d2f0c;--b-partial:#ffd98a;--b-no-bg:#232f47;--b-no:#c9d4ec;--b-owner-bg:#47201a;--b-owner:#ffc2b8}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 "Commissioner",system-ui,sans-serif}
+a{color:var(--link)}h1,h2,h3{font-family:"Rethink Sans","Commissioner",sans-serif;font-weight:700;line-height:1.12;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,3vw,2.2rem)}h3{font-size:1.25rem}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:16px;top:12px;z-index:9;background:var(--surface);color:var(--text);padding:10px 14px;border-radius:8px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}section{padding:40px 0;border-top:1px solid var(--line)}.lead{max-width:70ch;color:var(--muted)}
+.mono,.tag,.reg,.qid,.cita,.cifra b{font-family:"Reddit Mono",monospace}
+/* Hallmark: el libro de controles con una celda por pregunta real (150 + 50) y su resultado */
+.hallmark{background:var(--hero-bg);color:var(--hero-text)}.hallmark a{color:var(--hero-text)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:var(--wrap);margin:0 auto;padding:20px 16px 0}.tag{font-size:.85rem}
+.hero{max-width:var(--wrap);margin:0 auto;padding:24px 16px 40px;display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:start}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2rem,4.2vw,3.1rem)}.hero p{color:var(--hero-muted);max-width:62ch}.reg{color:var(--hero-accent);font-size:.9rem;margin-bottom:12px}
+.cifras{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:18px 0}.cifra{border-top:2px solid var(--hero-accent);padding-top:6px}
+.cifra b{display:block;font-size:1.9rem;color:var(--hero-text);font-weight:400}.cifra span{font-size:.85rem;color:var(--hero-muted)}
+.libro{background:var(--navy-800);border:1px solid var(--navy-600);border-radius:var(--radius);padding:14px}
+.libro svg{width:100%;height:auto;display:block}.libro figcaption{font-size:.85rem;color:var(--hero-muted);margin-top:8px}
+.libro .t{fill:var(--hero-muted);font:12px "Reddit Mono",monospace}
+.c-y{fill:var(--cell-yes)}.c-p{fill:var(--cell-partial)}.c-n{fill:var(--cell-no)}.c-o{fill:none;stroke:var(--cell-owner);stroke-width:2}.mal{fill:var(--hero-bg)}
+.leyenda{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.85rem;color:var(--hero-muted)}
+.leyenda li::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.leyenda .l-y::before{background:var(--cell-yes)}.leyenda .l-p::before{background:var(--cell-partial)}.leyenda .l-n::before{background:var(--cell-no)}
+.leyenda .l-o::before{border:2px solid var(--cell-owner);width:8px;height:8px}.leyenda .l-x::before{background:var(--cell-yes);box-shadow:inset 0 0 0 3px var(--cell-yes),inset 0 0 0 6px var(--hero-bg)}
+.cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font-weight:700;text-decoration:none;padding:11px 18px;border-radius:8px;border:0;font:inherit;font-weight:700;cursor:pointer}
+.hallmark .cta{color:var(--btn-text)}.cta.sec{background:transparent;color:inherit;border:1px solid currentColor}.hallmark .cta.sec{color:var(--hero-text)}
+.acciones{display:flex;flex-wrap:wrap;gap:10px}
+/* Tablas y listas */
+.tabla{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--surface);font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}th{background:var(--surface-2)}td.n{font-family:"Reddit Mono",monospace;white-space:nowrap}
+.pasos{padding-left:22px}.pasos li{margin-bottom:10px;max-width:75ch}
+.aviso{border-left:4px solid var(--hero-accent);background:var(--surface);padding:10px 14px;max-width:78ch}
+.mal-lista li{margin-bottom:10px;max-width:80ch}.mal-lista q{font-style:italic}
+details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
+footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+/* Demo de aprobación */
+.panel{display:flex;flex-wrap:wrap;gap:12px;align-items:end;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px;margin-bottom:14px}
+.panel label{display:block;font-weight:700;font-size:.9rem}#contadores{font-weight:700;flex-basis:100%;margin:0}
+select,textarea,input{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--muted);border-radius:8px;padding:8px 10px;max-width:100%}
+textarea,.editar input{width:100%}
+.items{list-style:none;padding:0;margin:0;display:grid;gap:12px}.item{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+.item.approved,.item.edited{border-left-color:var(--ok)}.item.rejected{border-left-color:var(--danger)}
+.item p{margin:0 0 8px;max-width:90ch}.qid{font-size:.8rem;color:var(--muted)}.q{font-weight:700}.expl{font-size:.95rem}.cita,.evid,.motivo,.hist{font-size:.85rem;color:var(--muted)}
+.motivo{color:var(--text)}.prop{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px;font-size:.85rem}
+.badge{font-weight:700;padding:2px 10px;border-radius:999px}.r-yes{background:var(--b-yes-bg);color:var(--b-yes)}.r-partial{background:var(--b-partial-bg);color:var(--b-partial)}
+.r-no,.r-n\/a{background:var(--b-no-bg);color:var(--b-no)}.r-owner{background:var(--b-owner-bg);color:var(--b-owner)}.conf,.est{color:var(--muted)}
+.acciones-item{display:flex;flex-wrap:wrap;gap:8px}.btn{font:inherit;font-size:.9rem;font-weight:700;padding:7px 14px;border-radius:8px;border:1px solid var(--muted);background:var(--surface);color:var(--text);cursor:pointer}
+.btn.ok{background:var(--ok);color:var(--ok-text);border-color:var(--ok)}.btn.no{color:var(--danger);border-color:var(--danger)}.btn:disabled{opacity:.55;cursor:not-allowed}
+.editar{display:grid;gap:6px;margin-top:10px;max-width:760px}.editar .btn{justify-self:start;margin-top:6px}.error{color:var(--danger);font-weight:700;font-size:.9rem}.error:empty{display:none}
+/* Trust page */
+.estado{font-size:.8rem;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}.e-in_place{background:var(--b-yes-bg);color:var(--b-yes)}
+.e-in_progress{background:var(--b-partial-bg);color:var(--b-partial)}.e-not_yet{background:var(--b-no-bg);color:var(--b-no)}
+.controles{list-style:none;padding:0;margin:0}.controles li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.controles li:last-child{border-bottom:0}
+.hallmark .lead{color:var(--hero-muted)}.hallmark h1{max-width:28ch}.hallmark .wrap{padding-top:18px;padding-bottom:30px}
