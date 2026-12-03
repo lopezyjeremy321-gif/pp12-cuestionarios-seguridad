@@ -1,0 +1,26 @@
+{
+  "/security-questionnaire-assistant/": {
+    "title": "Security questionnaire automation with citations: case study",
+    "description": "Case study: an assistant drafts SIG-Lite and CAIQ-style security questionnaire answers from your policies, cites each source and routes gaps to the owner."
+  },
+  "/es/asistente-cuestionarios/": {
+    "title": "Responder cuestionarios de seguridad con IA y citas · caso",
+    "description": "Caso de estudio: un asistente redacta respuestas a cuestionarios de seguridad estilo SIG Lite y CAIQ desde tus políticas, cita cada fuente y escala huecos."
+  },
+  "/demo/": {
+    "title": "Security questionnaire demo: approve, edit or reject answers",
+    "description": "Interactive demo: review the assistant's proposals for a 150-question SIG-Lite-style questionnaire, approve, edit or reject, and export approved answers."
+  },
+  "/es/demo/": {
+    "title": "Demo de aprobación de cuestionarios de seguridad con IA",
+    "description": "Demo interactiva: revisa las propuestas del asistente para un cuestionario estilo SIG Lite de 150 preguntas, apruébalas o edítalas y exporta las aprobadas."
+  },
+  "/": {
+    "title": "Security questionnaire automation with citations: case study",
+    "description": "Case study: an assistant drafts SIG-Lite and CAIQ-style security questionnaire answers from your policies, cites each source and routes gaps to the owner."
+  },
+  "/es/": {
+    "title": "Responder cuestionarios de seguridad con IA y citas · caso",
+    "description": "Caso de estudio: un asistente redacta respuestas a cuestionarios de seguridad estilo SIG Lite y CAIQ desde tus políticas, cita cada fuente y escala huecos."
+  }
+}
