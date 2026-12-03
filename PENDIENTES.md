@@ -8,5 +8,5 @@
 - [ ] Backend multiusuario (FastAPI) para la aprobación con usuarios reales y la biblioteca compartida; hoy la demo guarda en el navegador.
 - [ ] PDF escaneados (OCR) y Word (.docx) como formatos de entrada.
 - [ ] Video de 60–90 s del flujo (importar → aprobar → exportar) — pendiente.
-- [ ] Activar CI: el token de `gh` no tiene el permiso `workflow`; el archivo está en `docs/ci/pruebas.yml`. Jeremy: `gh auth refresh -s workflow` y moverlo a `.github/workflows/`.
+- [x] Activar CI: el token de `gh` no tiene el permiso `workflow`; el archivo está en `docs/ci/pruebas.yml`. Jeremy: `gh auth refresh -s workflow` y moverlo a `.github/workflows/`. — **Hecho 2026-12-03**: workflow en `.github/workflows/`, primera ejecución en verde.
 - [ ] Verificar los términos actuales de SIG y CAIQ si algún día se quiere importar un SIG Lite real de un cliente (el cliente tiene la licencia; el archivo no se publica).
