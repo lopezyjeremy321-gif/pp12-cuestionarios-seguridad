@@ -1,0 +1,16 @@
+# Security questionnaire automation with citations: case study
+
+> Case study: an assistant drafts SIG-Lite and CAIQ-style security questionnaire answers from your policies, cites each source and routes gaps to the owner.
+
+## Pages
+- [Security questionnaire automation with citations: case study](https://pp12-cuestionarios-seguridad.vercel.app/security-questionnaire-assistant/): Case study: an assistant drafts SIG-Lite and CAIQ-style security questionnaire answers from your policies, cites each source and routes gaps to the owner.
+- [Security questionnaire demo: approve, edit or reject answers](https://pp12-cuestionarios-seguridad.vercel.app/demo/): Interactive demo: review the assistant's proposals for a 150-question SIG-Lite-style questionnaire, approve, edit or reject, and export approved answers.
+- [Responder cuestionarios de seguridad con IA y citas · caso](https://pp12-cuestionarios-seguridad.vercel.app/es/asistente-cuestionarios/): Caso de estudio: un asistente redacta respuestas a cuestionarios de seguridad estilo SIG Lite y CAIQ desde tus políticas, cita cada fuente y escala huecos.
+- [Demo de aprobación de cuestionarios de seguridad con IA](https://pp12-cuestionarios-seguridad.vercel.app/es/demo/): Demo interactiva: revisa las propuestas del asistente para un cuestionario estilo SIG Lite de 150 preguntas, apruébalas o edítalas y exporta las aprobadas.
+- [Trust center · Rutas Logísticas SaaS (demo)](https://pp12-cuestionarios-seguridad.vercel.app/trust/): Example trust page generated from the same policies and evidence register the questionnaire assistant uses. Fictitious company.
+
+## About
+- Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/
+- Contact: jeremy@jeiperdservices.com
+
+<!-- generado por scripts/seo.py -->
