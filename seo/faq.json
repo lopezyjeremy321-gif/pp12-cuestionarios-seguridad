@@ -1,0 +1,106 @@
+{
+  "/": [
+    {
+      "q": "Does the security questionnaire assistant use an LLM to write the answers?",
+      "a": "No. The Yes / Partial / No answer comes from the control register, not from a language model, and the explanation is the cited policy paragraph. An LLM rewrite step is a pending option, still under the same citation rule."
+    },
+    {
+      "q": "Which questionnaire file formats can it import and fill in?",
+      "a": "Excel, CSV or text PDF. It finds the header row and the question, answer and comment columns in any order and writes the answers back into the customer's own file; scanned PDFs are not supported, and a PDF is exported as CSV."
+    },
+    {
+      "q": "What happens when my security policies don't cover a question?",
+      "a": "It should answer \"No evidence found — requires owner input\" and route it to you instead of guessing. In the test that happened for 7 of 13 unanswerable questions; the other 6 got a plausible but unsupported citation, which is why approval is mandatory."
+    },
+    {
+      "q": "Can the drafted answers go to the prospect without a human review?",
+      "a": "No. A person approves, edits or rejects each answer and every decision is logged; until approved, each answer in the exported file says \"DRAFT — pending owner approval\"."
+    },
+    {
+      "q": "Can it fill in a real SIG Lite or CAIQ questionnaire from a customer?",
+      "a": "The 200 test questions are original, written in SIG-Lite and CAIQ styles because neither questionnaire can be reproduced here. A real customer file is imported the same way, since the tool reads the columns, not a fixed question list."
+    },
+    {
+      "q": "Does this replace a SOC 2 or ISO 27001 audit?",
+      "a": "No. It is not an audit and not a substitute for SOC 2 or ISO 27001, and this case study uses a fictitious company, policies and evidence."
+    }
+  ],
+  "/security-questionnaire-assistant/": [
+    {
+      "q": "Does the security questionnaire assistant use an LLM to write the answers?",
+      "a": "No. The Yes / Partial / No answer comes from the control register, not from a language model, and the explanation is the cited policy paragraph. An LLM rewrite step is a pending option, still under the same citation rule."
+    },
+    {
+      "q": "Which questionnaire file formats can it import and fill in?",
+      "a": "Excel, CSV or text PDF. It finds the header row and the question, answer and comment columns in any order and writes the answers back into the customer's own file; scanned PDFs are not supported, and a PDF is exported as CSV."
+    },
+    {
+      "q": "What happens when my security policies don't cover a question?",
+      "a": "It should answer \"No evidence found — requires owner input\" and route it to you instead of guessing. In the test that happened for 7 of 13 unanswerable questions; the other 6 got a plausible but unsupported citation, which is why approval is mandatory."
+    },
+    {
+      "q": "Can the drafted answers go to the prospect without a human review?",
+      "a": "No. A person approves, edits or rejects each answer and every decision is logged; until approved, each answer in the exported file says \"DRAFT — pending owner approval\"."
+    },
+    {
+      "q": "Can it fill in a real SIG Lite or CAIQ questionnaire from a customer?",
+      "a": "The 200 test questions are original, written in SIG-Lite and CAIQ styles because neither questionnaire can be reproduced here. A real customer file is imported the same way, since the tool reads the columns, not a fixed question list."
+    },
+    {
+      "q": "Does this replace a SOC 2 or ISO 27001 audit?",
+      "a": "No. It is not an audit and not a substitute for SOC 2 or ISO 27001, and this case study uses a fictitious company, policies and evidence."
+    }
+  ],
+  "/es/": [
+    {
+      "q": "¿El asistente de cuestionarios de seguridad usa un LLM para redactar las respuestas?",
+      "a": "No. La respuesta Yes / Partial / No sale del registro de controles, no de un modelo de lenguaje, y la explicación es el párrafo de política citado. Un paso de reescritura con LLM queda como opción pendiente, siempre con la misma regla de citas."
+    },
+    {
+      "q": "¿Qué formatos de cuestionario puede importar y rellenar?",
+      "a": "Excel, CSV o PDF de texto. Encuentra la fila de cabecera y las columnas de pregunta, respuesta y comentario en cualquier orden y escribe las respuestas en el propio archivo del cliente; no lee PDF escaneados, y un PDF se exporta como CSV."
+    },
+    {
+      "q": "¿Qué pasa cuando mis políticas de seguridad no cubren una pregunta?",
+      "a": "Debe responder «No evidence found — requires owner input» y mandársela a usted en vez de adivinar. En la prueba eso pasó en 7 de 13 preguntas sin respuesta; las otras 6 recibieron una cita plausible pero sin respaldo, por eso la aprobación es obligatoria."
+    },
+    {
+      "q": "¿Las respuestas pueden ir al cliente sin revisión humana?",
+      "a": "No. Una persona aprueba, edita o rechaza cada respuesta y cada decisión queda registrada; hasta que se aprueba, cada respuesta del archivo exportado dice «DRAFT — pending owner approval»."
+    },
+    {
+      "q": "¿Puede rellenar un cuestionario SIG Lite o CAIQ real de un cliente?",
+      "a": "Las 200 preguntas de prueba son originales, escritas al estilo SIG Lite y CAIQ porque ninguno de los dos cuestionarios se puede reproducir aquí. Un archivo real de un cliente se importa igual, porque la herramienta lee las columnas, no una lista fija de preguntas."
+    },
+    {
+      "q": "¿Esto sustituye a una auditoría SOC 2 o ISO 27001?",
+      "a": "No. No es una auditoría ni sustituye a SOC 2 o ISO 27001, y este caso usa una empresa, políticas y evidencias ficticias."
+    }
+  ],
+  "/es/asistente-cuestionarios/": [
+    {
+      "q": "¿El asistente de cuestionarios de seguridad usa un LLM para redactar las respuestas?",
+      "a": "No. La respuesta Yes / Partial / No sale del registro de controles, no de un modelo de lenguaje, y la explicación es el párrafo de política citado. Un paso de reescritura con LLM queda como opción pendiente, siempre con la misma regla de citas."
+    },
+    {
+      "q": "¿Qué formatos de cuestionario puede importar y rellenar?",
+      "a": "Excel, CSV o PDF de texto. Encuentra la fila de cabecera y las columnas de pregunta, respuesta y comentario en cualquier orden y escribe las respuestas en el propio archivo del cliente; no lee PDF escaneados, y un PDF se exporta como CSV."
+    },
+    {
+      "q": "¿Qué pasa cuando mis políticas de seguridad no cubren una pregunta?",
+      "a": "Debe responder «No evidence found — requires owner input» y mandársela a usted en vez de adivinar. En la prueba eso pasó en 7 de 13 preguntas sin respuesta; las otras 6 recibieron una cita plausible pero sin respaldo, por eso la aprobación es obligatoria."
+    },
+    {
+      "q": "¿Las respuestas pueden ir al cliente sin revisión humana?",
+      "a": "No. Una persona aprueba, edita o rechaza cada respuesta y cada decisión queda registrada; hasta que se aprueba, cada respuesta del archivo exportado dice «DRAFT — pending owner approval»."
+    },
+    {
+      "q": "¿Puede rellenar un cuestionario SIG Lite o CAIQ real de un cliente?",
+      "a": "Las 200 preguntas de prueba son originales, escritas al estilo SIG Lite y CAIQ porque ninguno de los dos cuestionarios se puede reproducir aquí. Un archivo real de un cliente se importa igual, porque la herramienta lee las columnas, no una lista fija de preguntas."
+    },
+    {
+      "q": "¿Esto sustituye a una auditoría SOC 2 o ISO 27001?",
+      "a": "No. No es una auditoría ni sustituye a SOC 2 o ISO 27001, y este caso usa una empresa, políticas y evidencias ficticias."
+    }
+  ]
+}
