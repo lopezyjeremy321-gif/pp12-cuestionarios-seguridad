@@ -35,8 +35,8 @@ def ratio(a, b):
     return (la + 0.05) / (lb + 0.05)
 
 
-TEXTO = {"texto/papel": ("#17202e", "#f7f4ec"), "texto/blanco": ("#17202e", "#ffffff"), "texto/th": ("#17202e", "#efeadd"), "apagado/papel": ("#4a5262", "#f7f4ec"),
-         "apagado/blanco": ("#4a5262", "#ffffff"), "enlace/papel": ("#0f6a5b", "#f7f4ec"), "enlace/blanco": ("#0f6a5b", "#ffffff"), "peligro": ("#a3321f", "#ffffff"),
+TEXTO = {"texto/papel": ("#17202e", "#f4f5f7"), "texto/blanco": ("#17202e", "#ffffff"), "texto/th": ("#17202e", "#e8eaee"), "apagado/papel": ("#4a5262", "#f4f5f7"),
+         "apagado/blanco": ("#4a5262", "#ffffff"), "enlace/papel": ("#0f6a5b", "#f4f5f7"), "enlace/blanco": ("#0f6a5b", "#ffffff"), "peligro": ("#a3321f", "#ffffff"),
          "héroe": ("#f2efe6", "#14213d"), "héroe apagado": ("#c4c9d6", "#14213d"), "héroe apagado/libro": ("#c4c9d6", "#1d2e52"), "registro": ("#f2b84b", "#14213d"),
          "botón": ("#14213d", "#f2b84b"), "botón ok": ("#ffffff", "#0f6a5b"), "yes": ("#0b4f43", "#d9f2ea"), "partial": ("#6b4a00", "#fbecc8"), "no": ("#2c3a57", "#e3e7f0"),
          "dueño": ("#8a2a1a", "#fde2dd"), "osc texto": ("#ece8de", "#0e131c"), "osc tarjeta": ("#ece8de", "#161d29"), "osc th": ("#ece8de", "#1e2735"),

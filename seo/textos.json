@@ -1,26 +1,30 @@
 {
   "/security-questionnaire-assistant/": {
-    "title": "Security questionnaire automation with citations: case study",
-    "description": "Case study: an assistant drafts SIG-Lite and CAIQ-style security questionnaire answers from your policies, cites each source and routes gaps to the owner."
+    "title": "Security questionnaire assistant for SaaS | Jeiperd",
+    "description": "Case study: drafts SIG-Lite and CAIQ-style answers from your policies, cites each source and routes gaps to the owner. Try the approval demo."
   },
   "/es/asistente-cuestionarios/": {
-    "title": "Responder cuestionarios de seguridad con IA y citas · caso",
-    "description": "Caso de estudio: un asistente redacta respuestas a cuestionarios de seguridad estilo SIG Lite y CAIQ desde tus políticas, cita cada fuente y escala huecos."
+    "title": "Cuestionarios de seguridad con IA para SaaS | Jeiperd",
+    "description": "Caso: redacta respuestas estilo SIG Lite y CAIQ desde sus políticas, cita cada fuente y manda los huecos al dueño. Pruebe la demo de aprobación."
   },
   "/demo/": {
-    "title": "Security questionnaire demo: approve, edit or reject answers",
+    "title": "Security questionnaire approval demo | Jeiperd",
     "description": "Interactive demo: review the assistant's proposals for a 150-question SIG-Lite-style questionnaire, approve, edit or reject, and export approved answers."
   },
   "/es/demo/": {
-    "title": "Demo de aprobación de cuestionarios de seguridad con IA",
+    "title": "Demo: aprobar cuestionarios de seguridad | Jeiperd",
     "description": "Demo interactiva: revisa las propuestas del asistente para un cuestionario estilo SIG Lite de 150 preguntas, apruébalas o edítalas y exporta las aprobadas."
   },
   "/": {
-    "title": "Security questionnaire automation with citations: case study",
-    "description": "Case study: an assistant drafts SIG-Lite and CAIQ-style security questionnaire answers from your policies, cites each source and routes gaps to the owner."
+    "title": "Security questionnaire assistant for SaaS | Jeiperd",
+    "description": "Case study: drafts SIG-Lite and CAIQ-style answers from your policies, cites each source and routes gaps to the owner. Try the approval demo."
   },
   "/es/": {
-    "title": "Responder cuestionarios de seguridad con IA y citas · caso",
-    "description": "Caso de estudio: un asistente redacta respuestas a cuestionarios de seguridad estilo SIG Lite y CAIQ desde tus políticas, cita cada fuente y escala huecos."
+    "title": "Cuestionarios de seguridad con IA para SaaS | Jeiperd",
+    "description": "Caso: redacta respuestas estilo SIG Lite y CAIQ desde sus políticas, cita cada fuente y manda los huecos al dueño. Pruebe la demo de aprobación."
+  },
+  "/trust/": {
+    "title": "Example trust page for a SaaS startup (demo) | Jeiperd",
+    "description": "Example trust page for a fictitious SaaS, built from the same policies and evidence register as the questionnaire assistant. See the case study."
   }
 }

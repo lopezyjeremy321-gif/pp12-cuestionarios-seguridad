@@ -5,7 +5,7 @@
 @font-face{font-family:"Commissioner";font-weight:700;font-display:swap;src:url(/fonts/Commissioner-700.woff2) format("woff2")}
 @font-face{font-family:"Reddit Mono";font-weight:400;font-display:swap;src:url(/fonts/RedditMono-400.woff2) format("woff2")}
 /* Capa 1 · primitivos */
-:root{--paper-50:#f7f4ec;--paper-0:#ffffff;--paper-100:#efeadd;--paper-300:#d6cfbd;--ink-900:#17202e;--ink-600:#4a5262;
+:root{--paper-50:#f4f5f7;--paper-0:#ffffff;--paper-100:#e8eaee;--paper-300:#cdd1d8;--ink-900:#17202e;--ink-600:#4a5262;
 --navy-900:#14213d;--navy-950:#0a1020;--navy-800:#1d2e52;--navy-600:#3a4d78;--ochre-400:#f2b84b;--verdigris-700:#0f6a5b;--verdigris-300:#6fd6bf;
 --teal-400:#4cc3a5;--steel-300:#8fa1c7;--coral-400:#ff8a7a;--rust-700:#a3321f;--rust-300:#ff9e8c;
 --night-950:#0e131c;--night-900:#161d29;--night-800:#1e2735;--night-600:#334055;
@@ -51,7 +51,7 @@ h2{font-size:clamp(1.6rem,3vw,2.2rem)}h3{font-size:1.25rem}
 .tabla{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--surface);font-size:.95rem}
 th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}th{background:var(--surface-2)}td.n{font-family:"Reddit Mono",monospace;white-space:nowrap}
 .pasos{padding-left:22px}.pasos li{margin-bottom:10px;max-width:75ch}
-.aviso{border-left:4px solid var(--hero-accent);background:var(--surface);padding:10px 14px;max-width:78ch}
+.aviso{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:10px 14px;max-width:78ch}
 .mal-lista li{margin-bottom:10px;max-width:80ch}.mal-lista q{font-style:italic}
 details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
 footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}

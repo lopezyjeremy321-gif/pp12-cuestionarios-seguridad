@@ -48,12 +48,12 @@ T = {
     "en": {"path": "/security-questionnaire-assistant/", "other": "/es/asistente-cuestionarios/", "ol": "Español", "demo": "/demo/", "odemo": "/es/demo/",
            "title": "Security questionnaire assistant with citations and owner approval · case study",
            "desc": "An assistant that drafts answers to vendor security questionnaires (SIG-Lite-style and CAIQ-style, own questions) from a startup's policies, cites the paragraph and evidence for every answer, routes gaps to the owner and exports the filled file. Measured on 200 questions.",
-           "skip": "Skip to content", "tag": "PP12 · Security questionnaire assistant", "reg": "200 questions · 106 policy paragraphs · 35 evidence records · fictitious company",
-           "h1": "A 150-question security questionnaire, drafted in {s} seconds. Every answer cites its source, and nothing ships without the owner's approval.",
+           "skip": "Skip to content", "tag": "Security questionnaire assistant", "reg": "Measured on 200 questions, 106 policy paragraphs and 35 evidence records from a fictitious company.",
+           "h1": "Security questionnaire assistant: 150 questions drafted in {s} seconds, each answer cited and approved by the owner",
            "hero": "For the founder of a 9-person logistics SaaS whose Fortune 1000 prospect just sent a 200-question security questionnaire. The assistant reads your policies, proposes Yes / Partial / No with the exact paragraph and evidence, and sends whatever it cannot back up to you instead of guessing.",
            "c": {"cob": "of the 200 questions got a proposed answer with a citation", "cita": "of those proposals cite the right paragraph (hand-labelled truth)", "rev": "flagged for owner review (no evidence, low confidence or negation)", "yes": "“Yes” answers without evidence (enforced by a test)"},
            "cta": "Try the approval demo", "cta2": "See the trust page",
-           "fig": "Each square is one real question: 150 SIG-Lite-style (top) and 50 CAIQ-style (bottom). A dark dot marks a wrong or unneeded citation.",
+           "fig": "Each square is one question: 150 SIG-Lite-style (top) and 50 CAIQ-style (bottom). A dark dot marks a wrong or unneeded citation.",
            "leg": {"y": "Yes", "p": "Partial", "n": "No", "o": "No evidence: owner input", "x": "wrong citation"},
            "res_h": "Measured results", "res_p": "Ground truth was written by hand before the retriever existed (datos/etiquetas.txt). The SIG-Lite-style questionnaire was used to tune thresholds; the CAIQ-style one is the control set and was run once at the end.",
            "cols": ["Measure", "SIG-Lite-style · 150 (tuning)", "CAIQ-style · 50 (control)", "Total · 200"],
@@ -87,12 +87,12 @@ T = {
     "es": {"path": "/es/asistente-cuestionarios/", "other": "/security-questionnaire-assistant/", "ol": "English", "demo": "/es/demo/", "odemo": "/demo/",
            "title": "Asistente de cuestionarios de seguridad con citas y aprobación del dueño · caso de estudio",
            "desc": "Un asistente que redacta las respuestas a cuestionarios de seguridad de clientes (estilo SIG Lite y CAIQ, preguntas propias) a partir de las políticas de una startup, cita el párrafo y la evidencia de cada respuesta, manda los huecos al dueño y exporta el archivo lleno. Medido con 200 preguntas.",
-           "skip": "Saltar al contenido", "tag": "PP12 · Asistente de cuestionarios de seguridad", "reg": "200 preguntas · 106 párrafos de política · 35 evidencias · empresa ficticia",
-           "h1": "Un cuestionario de seguridad de 150 preguntas, en borrador en {s} segundos. Cada respuesta cita su fuente y nada sale sin la aprobación del dueño.",
+           "skip": "Saltar al contenido", "tag": "Asistente de cuestionarios de seguridad", "reg": "Medido con 200 preguntas, 106 párrafos de política y 35 evidencias de una empresa ficticia.",
+           "h1": "Asistente de cuestionarios de seguridad: 150 preguntas en borrador en {s} segundos, cada respuesta con su cita y aprobada por el dueño",
            "hero": "Para el fundador de un SaaS logístico de 9 personas al que un cliente Fortune 1000 acaba de mandar un cuestionario de 200 preguntas. El asistente lee sus políticas, propone Yes / Partial / No con el párrafo y la evidencia exactos, y lo que no puede respaldar se lo manda a usted en vez de adivinar.",
            "c": {"cob": "de las 200 preguntas recibieron una propuesta con cita", "cita": "de esas propuestas citan el párrafo correcto (verdad etiquetada a mano)", "rev": "marcadas para revisión del dueño (sin evidencia, confianza baja o negación)", "yes": "respuestas «Yes» sin evidencia (lo impone un test)"},
            "cta": "Pruebe la demo de aprobación", "cta2": "Vea la trust page",
-           "fig": "Cada cuadro es una pregunta real: 150 estilo SIG Lite (arriba) y 50 estilo CAIQ (abajo). Un punto oscuro marca una cita equivocada o innecesaria.",
+           "fig": "Cada cuadro es una pregunta: 150 estilo SIG Lite (arriba) y 50 estilo CAIQ (abajo). Un punto oscuro marca una cita equivocada o innecesaria.",
            "leg": {"y": "Yes", "p": "Partial", "n": "No", "o": "Sin evidencia: al dueño", "x": "cita equivocada"},
            "res_h": "Resultados medidos", "res_p": "La verdad de referencia se escribió a mano antes de que existiera el buscador (datos/etiquetas.txt). Con el cuestionario estilo SIG Lite se ajustaron los umbrales; el estilo CAIQ es el conjunto de control y se corrió una sola vez al final.",
            "cols": ["Medición", "Estilo SIG Lite · 150 (ajuste)", "Estilo CAIQ · 50 (control)", "Total · 200"],
@@ -207,11 +207,11 @@ def caso(lang) -> str:
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag">{t["tag"]}</span><a href="{t["other"]}" hreflang="{"es" if lang == "en" else "en"}" lang="{"es" if lang == "en" else "en"}">{t["ol"]}</a></div>
-<div class="hero"><div><p class="reg">{t["reg"]}</p><h1>{E(t["h1"].replace("{s}", str(max(1, round(SQ["segundos_proceso"])))))}</h1><p>{E(t["hero"])}</p><div class="cifras">{cifras}</div>
+<div class="hero"><div><h1>{E(t["h1"].replace("{s}", str(max(1, round(SQ["segundos_proceso"])))))}</h1><p>{E(t["hero"])}</p><p class="reg">{t["reg"]}</p><div class="cifras">{cifras}</div>
 <p class="acciones"><a class="cta" href="{t["demo"]}">{t["cta"]}</a><a class="cta sec" href="/trust/" hreflang="en">{t["cta2"]}</a></p></div>{libro(lang, t)}</div></header>
 <main id="main" class="wrap">
 <section aria-labelledby="h-res"><h2 id="h-res">{t["res_h"]}</h2><p class="lead">{E(t["res_p"])}</p>
-<div class="tabla"><table><thead><tr>{"".join(f'<th scope="col">{E(c)}</th>' for c in t["cols"])}</tr></thead><tbody>{filas}{tiempos}</tbody></table></div>
+<div class="tabla" tabindex="0" role="region" aria-label="{"Tabla de resultados" if es else "Results table"}"><table><thead><tr>{"".join(f'<th scope="col">{E(c)}</th>' for c in t["cols"])}</tr></thead><tbody>{filas}{tiempos}</tbody></table></div>
 <p class="aviso">{E(t["tiempo_n"])}</p><p>{E(t["pdf"])}</p></section>
 <section aria-labelledby="h-how"><h2 id="h-how">{t["how_h"]}</h2><ol class="pasos">{"".join(f"<li>{E(x)}</li>" for x in t["how"])}</ol></section>
 <section aria-labelledby="h-mal"><h2 id="h-mal">{t["mal_h"]}</h2><p class="lead">{E(t["mal_p"])}</p><ul class="mal-lista">{mal}</ul></section>
@@ -249,12 +249,12 @@ def trust() -> str:
     desc = "Example trust page generated from the same policies and evidence register the questionnaire assistant uses. Fictitious company."
     return head("en", f"Trust center · {d['empresa']}", desc, "/trust/") + f"""</head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header class="hallmark"><div class="bar"><span class="tag">Trust center · example generated by PP12</span><a href="/security-questionnaire-assistant/">Case study</a></div>
-<div class="wrap"><p class="reg">Demo: fictitious company. Self-reported controls; this is not an audit report.</p><h1>{E(d["empresa"])} trust center</h1>
+<header class="hallmark"><div class="bar"><span class="tag">Trust center example from the questionnaire assistant</span><a href="/security-questionnaire-assistant/">Case study</a></div>
+<div class="wrap"><h1>{E(d["empresa"])} trust center</h1><p class="reg">Demo: fictitious company. Self-reported controls; this is not an audit report.</p>
 <p class="lead">How we protect the shipments, routes and driver data our customers entrust to us. Each control below is shown as “In place” only if our policy says it is implemented and we hold evidence for it.</p></div></header>
 <main id="main" class="wrap">
 <section aria-labelledby="h-ctl"><h2 id="h-ctl">Controls</h2><div class="grid2">{grupos}</div></section>
-<section aria-labelledby="h-sub"><h2 id="h-sub">Subprocessors</h2><div class="tabla"><table><thead><tr><th scope="col">Subprocessor</th><th scope="col">Purpose</th><th scope="col">Location</th></tr></thead><tbody>{subs}</tbody></table></div>
+<section aria-labelledby="h-sub"><h2 id="h-sub">Subprocessors</h2><div class="tabla" tabindex="0" role="region" aria-label="Subprocessors table"><table><thead><tr><th scope="col">Subprocessor</th><th scope="col">Purpose</th><th scope="col">Location</th></tr></thead><tbody>{subs}</tbody></table></div>
 <p>We notify customers at least 30 days before adding a subprocessor.</p></section>
 <section aria-labelledby="h-docs"><h2 id="h-docs">Documents available under NDA</h2><ul>{docs}</ul></section>
 <section aria-labelledby="h-road"><h2 id="h-road">Roadmap</h2><ul><li>Independent penetration test: planned for Q2 2027.</li><li>SOC 2 readiness project: planned to start in Q2 2027.</li><li>Full disaster recovery exercise in the second region: planned for Q1 2027.</li></ul></section>
